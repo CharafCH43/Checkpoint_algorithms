@@ -1,0 +1,61 @@
+ALGORITHM Sum_Distinct
+
+VAR
+    A, B : ARRAY[100] OF INTEGER
+    n, m : INTEGER
+    i, j : INTEGER
+    found : BOOLEAN
+    sum : INTEGER
+
+BEGIN
+    // Initialize sum of distinct elements
+    sum := 0
+
+    // Read size and elements of Set A
+    Read(n)
+    FOR i := 0 TO n-1 DO
+        Read(A[i])
+    END_FOR
+
+    // Read size and elements of Set B
+    Read(m)
+    FOR i := 0 TO m-1 DO
+        Read(B[i])
+    END_FOR
+
+    // Check elements of A that are NOT in B
+    FOR i := 0 TO n-1 DO
+        found := FALSE
+
+        FOR j := 0 TO m-1 DO
+            IF (A[i] = B[j]) THEN
+                found := TRUE
+            END_IF
+        END_FOR
+
+        // If element is not found in B, add it to sum
+        IF (found = FALSE) THEN
+            sum := sum + A[i]
+        END_IF
+    END_FOR
+
+    // Check elements of B that are NOT in A
+    FOR i := 0 TO m-1 DO
+        found := FALSE
+
+        FOR j := 0 TO n-1 DO
+            IF (B[i] = A[j]) THEN
+                found := TRUE
+            END_IF
+        END_FOR
+
+        // If element is not found in A, add it to sum
+        IF (found = FALSE) THEN
+            sum := sum + B[i]
+        END_IF
+    END_FOR
+
+    // Output result
+    Write(sum)
+
+END

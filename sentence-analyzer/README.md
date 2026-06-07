@@ -1,38 +1,50 @@
-# Sentence Analyzer Algorithm
+# Algorithmic Checkpoints Project
 
-## 1.Description
-This project implements an algorithm that reads a sentence character by character until a period (.) is reached. It calculates:
-- The number of characters
-- The number of words
-- The number of vowels
+## Author
+CHELLOUF CharfEddine
 
 ---
 
-## 2.How It Works
-The algorithm processes each character one by one:
-- Stops when it encounters '.'
-- Counts every character for length
-- Detects vowels (a, e, i, o, u)
-- Detects words using a flag system (`inWord`)
+# 📌 Overview
+This repository contains multiple algorithmic solutions developed as part of programming checkpoints. The project focuses on:
+- Character processing algorithms
+- Array manipulation
+- Nested loops
+- Procedures and functions
+- Orthogonality and vector operations
 
 ---
 
-## 3.Variables Used
-- `length`: counts total characters
-- `words`: counts number of words
-- `vowels`: counts number of vowels
-- `inWord`: helps detect word boundaries
+# CHECKPOINT 1: Sentence Analyzer
+
+## Description
+This algorithm reads a sentence character by character until a period (.) is reached. It calculates:
+- Number of characters
+- Number of words
+- Number of vowels
 
 ---
 
-## 4.Logic Summary
-- Words are separated by a single space
-- Each character is processed individually
-- The sentence ends with a dot (.)
+## How It Works
+- Reads input character by character
+- Stops at '.'
+- Uses counters to track:
+  - length
+  - words
+  - vowels
+- Uses a flag (`inWord`) to detect word boundaries
 
 ---
 
-## 5.Example
+## Variables Used
+- `length` → counts characters
+- `words` → counts words
+- `vowels` → counts vowels
+- `inWord` → tracks word state
+
+---
+
+## Example
 Input:
 hello world.
 
@@ -43,5 +55,67 @@ Output:
 
 ---
 
-## 6.Author
-CHELLOUF CharfEddine
+# CHECKPOINT 2: Arrays & Dot Product
+
+---
+
+## Problem 1: Sum of Distinct Elements
+
+### 📌 Description
+Given two sets, the algorithm computes the sum of all elements that appear in only one set.
+
+### Approach
+- Use arrays to store both sets
+- Compare each element using nested loops
+- Add only non-common elements
+
+### Concepts Used
+- Arrays
+- Nested loops
+- Boolean flag (`found`)
+
+---
+
+## Problem 2: Dot Product & Orthogonality
+
+### Description
+This problem calculates the dot product of two vectors and checks whether they are orthogonal.
+
+### Approach
+- Use arrays to represent vectors
+- Compute dot product using:
+  sum(v1[i] * v2[i])
+- If result = 0 → vectors are orthogonal
+
+---
+
+## Two Implementations
+
+### Procedure Version
+- Uses `VAR ps` (call by reference)
+- Updates result inside procedure
+
+### Function Version
+- Returns dot product directly
+- Used inside condition
+
+---
+
+## Concepts Used
+- Arrays
+- Nested loops
+- Procedures
+- Functions
+- Call by reference (VAR)
+
+---
+
+# Features
+✔ Character processing  
+✔ Array manipulation  
+✔ Nested loops  
+✔ Procedures & functions  
+✔ Clean algorithmic design  
+
+---
+

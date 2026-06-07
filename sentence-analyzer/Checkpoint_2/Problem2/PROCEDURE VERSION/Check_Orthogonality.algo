@@ -1,0 +1,39 @@
+ALGORITHM Check_Orthogonality
+
+VAR
+    v1, v2 : ARRAY[100] OF INTEGER
+    n, t : INTEGER
+    i, j : INTEGER
+    ps : INTEGER
+
+BEGIN
+    // Read vector size and number of tests
+    Read(n)
+    Read(t)
+
+    // Process t pairs of vectors
+    FOR i := 1 TO t DO
+
+        // Read vector v1
+        FOR j := 0 TO n-1 DO
+            Read(v1[j])
+        END_FOR
+
+        // Read vector v2
+        FOR j := 0 TO n-1 DO
+            Read(v2[j])
+        END_FOR
+
+        // Compute dot product using procedure
+        CALL dot_product(v1, v2, n, ps)
+
+        // Check orthogonality
+        IF (ps = 0) THEN
+            Write("Orthogonal")
+        ELSE
+            Write("Not Orthogonal")
+        END_IF
+
+    END_FOR
+
+END

@@ -1,0 +1,30 @@
+ALGORITHM Orthogonality_Function
+
+VAR
+    v1, v2 : ARRAY[100] OF INTEGER
+    n, t : INTEGER
+    i, j : INTEGER
+
+BEGIN
+    Read(n)
+    Read(t)
+
+    FOR i := 1 TO t DO
+
+        FOR j := 0 TO n-1 DO
+            Read(v1[j])
+        END_FOR
+
+        FOR j := 0 TO n-1 DO
+            Read(v2[j])
+        END_FOR
+
+        IF (dot_product(v1, v2, n) = 0) THEN
+            Write("Orthogonal")
+        ELSE
+            Write("Not Orthogonal")
+        END_IF
+
+    END_FOR
+
+END
