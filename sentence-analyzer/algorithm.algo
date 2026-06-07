@@ -1,0 +1,45 @@
+Algorithm Sentence_Analysis
+
+Variables:
+    ch : character
+    length, words, vowels : integer
+    inWord : boolean
+
+Begin
+    length := 0
+    words := 0
+    vowels := 0
+    inWord := false
+
+    Read(ch)
+
+    WHILE (ch <> '.') DO
+
+        // Count characters
+        length := length + 1
+
+        // Count vowels
+        If (ch = 'a' OR ch = 'e' OR ch = 'i' OR ch = 'o' OR ch = 'u'
+            OR ch = 'A' OR ch = 'E' OR ch = 'I' OR ch = 'O' OR ch = 'U') THEN
+            vowels := vowels + 1
+        END_IF
+
+        // Count words
+        IF (ch <> ' ' AND inWord = false) THEN
+            words := words + 1
+            inWord := true
+        END_IF
+
+        IF (ch = ' ') THEN
+            inWord := false
+        END_IF
+
+        Read(ch)
+
+    END_WHILE
+
+    Write("Length = ", length)
+    Write("Words = ", words)
+    Write("Vowels = ", vowels)
+
+End
